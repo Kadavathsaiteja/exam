@@ -1,1 +1,1 @@
-CREATE WEATHER
+USE ES6 (arrow functions,promises ,async/await) to fetch weather data and display it as a graph. Publish the code on github along with output screen shots.
